@@ -7,7 +7,7 @@ Program Python sederhana berbasis terminal untuk mengelola pemesanan tiket bus.
 - Input kode bus dan tujuan
 - Menampilkan harga tiket
 - Perhitungan total harga
-- Gratis 1 tiket jika pembelian ≥ 3
+- Gratis jam tangan jika pembelian ≥ 3
 - Perhitungan PPN 5%
 - Menghitung total bayar dan uang kembalian
 
